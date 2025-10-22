@@ -1,0 +1,109 @@
+<resources>
+    <string name="app_name">TSDMH_7S21_252_HAEA_P2P1</string>
+    <string name="p1t1">Test de conocimientos de ISC</string>
+    <string name="p1decri1">Imagen para test</string>
+
+    <string name="p2t2">Test sobre ISC</string>
+
+    <string name="preg1">1.- ¿Qué significa “bug” en programación?</string>
+    <string name="preg1r1">Un tipo de archivo ejecutable</string>
+    <string name="preg1r2">Un error en el código</string>
+    <string name="preg1r3">Un lenguaje de programación</string>
+
+    <string name="preg2">2.- ¿Cuál de las siguientes opciones no es un sistema operativo?</string>
+    <string name="preg2r1">Windows</string>
+    <string name="preg2r2">Android</string>
+    <string name="preg2r3">Python</string>
+
+    <string name="preg3">3.- ¿Qué lenguaje se considera el “padre” de muchos lenguajes modernos como C++, Java y Python?</string>
+    <string name="preg3r1">COBOL</string>
+    <string name="preg3r2">C</string>
+    <string name="preg3r3">Pascal</string>
+
+    <string name="preg4">4.- ¿Qué es un “framework”?</string>
+    <string name="preg4r1">Una red social para programadores</string>
+    <string name="preg4r2">Un conjunto de herramientas y estructuras para desarrollar software</string>
+    <string name="preg4r3">Un error del sistema operativo</string>
+
+    <string name="preg5">5.- ¿Qué protocolo se usa para transferir páginas web?</string>
+    <string name="preg5r1">FTP</string>
+    <string name="preg5r2">HTTP</string>
+    <string name="preg5r3">SMTP</string>
+
+    <string name="preg6">6.- ¿Cuál de estos lenguajes es de tipado dinámico?</string>
+    <string name="preg6r1">C++</string>
+    <string name="preg6r2">Java</string>
+    <string name="preg6r3">Python</string>
+
+    <string name="preg7">7.- ¿Qué significa “compilar” un programa?</string>
+    <string name="preg7r1">Traducir el código fuente a lenguaje máquina</string>
+    <string name="preg7r2">Ejecutar el programa</string>
+    <string name="preg7r3">Subirlo a internet</string>
+
+    <string name="preg8">8.- Si un videojuego se congela, ¿cuál podría ser la causa más común?</string>
+    <string name="preg8r1">Falta de RAM o errores en el código</string>
+    <string name="preg8r2">Demasiados FPS</string>
+    <string name="preg8r3">Exceso de gráficos en 8 bits</string>
+
+    <string name="preg9">9.- ¿Qué técnica se usa para proteger contraseñas en bases de datos?</string>
+    <string name="preg9r1">Compresión</string>
+    <string name="preg9r2">Hashing</string>
+    <string name="preg9r3">Encriptación binaria aleatoria</string>
+
+    <string name="preg10">10.- ¿Qué rama de la ingeniería en sistemas se encarga de crear programas que “aprenden” solos?</string>
+    <string name="preg10r1">Redes</string>
+    <string name="preg10r2">Inteligencia Artificial</string>
+    <string name="preg10r3">Ingeniería del Software</string>
+
+    <string name="preg11">11.- ¿Qué significa la sigla “IoT”?</string>
+    <string name="preg11r1">Internet of Things</string>
+    <string name="preg11r2">Input of Technology</string>
+    <string name="preg11r3">Internal Operating Transmission</string>
+
+    <string name="preg12">12.- ¿Qué hace un “debugger”?</string>
+    <string name="preg12r1">Infecta programas</string>
+    <string name="preg12r2">Encuentra y corrige errores en el código</string>
+    <string name="preg12r3">Optimiza gráficos</string>
+
+    <string name="preg13">13.- ¿Qué lenguaje es más común para desarrollar aplicaciones Android?</string>
+    <string name="preg13r1">Kotlin</string>
+    <string name="preg13r2">Swift</string>
+    <string name="preg13r3">C</string>
+
+    <string name="preg14">14.- Si un programador dice “mi código funciona, pero no sé por qué”, está viviendo:</string>
+    <string name="preg14r1">Un milagro informático</string>
+    <string name="preg14r2">Un caso de código zombie</string>
+    <string name="preg14r3">Una situación común</string>
+
+    <string name="preg15">15.- ¿Qué significa la sigla “SQL”?</string>
+    <string name="preg15r1">Structured Query Language</string>
+    <string name="preg15r2">Simple Question Logic</string>
+    <string name="preg15r3">System Query Loader</string>
+
+    <string name="preg16">16.- ¿Qué hace un servidor DNS?</string>
+    <string name="preg16r1">Almacena contraseñas</string>
+    <string name="preg16r2">Traduce nombres de dominio en direcciones IP</string>
+    <string name="preg16r3">Genera certificados de seguridad</string>
+
+    <string name="preg17">17.- ¿Qué paradigma de programación se basa en “objetos” que tienen atributos y métodos?</string>
+    <string name="preg17r1">Programación funcional</string>
+    <string name="preg17r2">Programación estructurada</string>
+    <string name="preg17r3">Programación orientada a objetos</string>
+
+    <string name="preg18">18.- ¿Qué herramienta se usa para controlar versiones de código?</string>
+    <string name="preg18r1">Git</string>
+    <string name="preg18r2">Visual Studio</string>
+    <string name="preg18r3">MySQL</string>
+
+    <string name="preg19">19.- ¿Qué lenguaje tiene como lema “Write once, run anywhere”?</string>
+    <string name="preg19r1">C#</string>
+    <string name="preg19r2">Python</string>
+    <string name="preg19r3">Java</string>
+
+    <string name="preg20">20.- ¿Quien toma más café durante un proyecto?</string>
+    <string name="preg20r1">El jefe</string>
+    <string name="preg20r2">El programador</string>
+    <string name="preg20r3">El servidor</string>
+
+    <string name="btnres">Da clic para ver tu resultado</string>
+</resources>
